@@ -1,33 +1,30 @@
 # Intensiv erfahren – MkDocs-Version
 
-Diese Version setzt auf **MkDocs + Material for MkDocs** – passend zum Aufbau deines SIB-Trainings-Repositories. Die Seiteninhalte liegen als Markdown-Dateien in `docs/`. Das Layout wird über `docs/stylesheets/extra.css` gestaltet.
+Diese Version setzt auf **MkDocs + Material for MkDocs**. Die Seiteninhalte liegen als Markdown-Dateien in `docs/`. Das Layout wird über `docs/stylesheets/extra.css` gestaltet.
 
 ## Lokal ansehen
 
 ```bash
-python -m pip install mkdocs-material
+pip install mkdocs
+pip install mkdocs-material
 mkdocs serve
 ```
 
 Dann die lokale Adresse öffnen, die MkDocs im Terminal ausgibt (standardmäßig `http://127.0.0.1:8000/`).
 
-## Selbst bearbeiten
+## Bearbeiten
 
-| Was möchtest du ändern? | Datei |
+| Ort | Datei |
 |---|---|
 | Startseite und Texte | `docs/index.md` |
 | Podcast-Informationen | `docs/podcast.md` |
 | Episoden-Seite | `docs/episoden.md` |
 | Über den Podcast / Hosts | `docs/ueber.md` |
-| Kontakt | `docs/kontakt.md` |
-| Impressum | `docs/impressum.md` |
-| Datenschutz | `docs/datenschutz.md` |
 | Farben, Abstände, Karten, Responsive Design | `docs/stylesheets/extra.css` |
 | Episodenanzeige | `docs/javascripts/episodes.js` |
 | Navigation und MkDocs-Einstellungen | `mkdocs.yml` |
 | Kopfzeile / Schriftarten | `overrides/main.html` |
 
-Die meisten Inhalte sind normales Markdown. Du kannst sie in GitHub direkt im Browser bearbeiten oder lokal mit einem Texteditor / VS Code.
 
 ## GitHub Pages veröffentlichen
 
@@ -38,7 +35,7 @@ Die meisten Inhalte sind normales Markdown. Du kannst sie in GitHub direkt im Br
 
 ## Spotify-Episoden automatisch aktualisieren
 
-Die Website kann Episoden aus einer öffentlichen RSS-Feed-Adresse darstellen. Der Podcast-Betreiber muss dir den öffentlichen Feed bereitstellen; dein fehlender Zugriff auf das Spotify-Konto ist kein Problem, sofern ein öffentlicher Feed existiert.
+Die Website kann Episoden aus einer öffentlichen RSS-Feed-Adresse darstellen. Der Podcast-Betreiber muss dir den öffentlichen Feed bereitstellen.
 
 1. Feed-URL in `docs/config.json` unter `rss_feed_url` eintragen.
 2. Der Workflow zum Synchronisieren kann als separater GitHub Actions Workflow eingerichtet werden (siehe `scripts/update_episodes.py` im ZIP der ursprünglichen HTML-Version oder bitte um Ergänzung dieser MkDocs-Version). Der Workflow muss die Datei `docs/episodes.json` aktualisieren.
@@ -52,9 +49,5 @@ Formulare werden nicht von GitHub Pages selbst verarbeitet. Die Seite enthält e
 
 ## Rechtliches
 
-Impressum und Datenschutz sind Vorlagen mit Platzhaltern. Vor Veröffentlichung korrekt ausfüllen und prüfen. Keine Patientendaten oder sensiblen Gesundheitsdaten über das Kontaktformular anfordern.
+Impressum und Datenschutz sind Vorlagen mit Platzhaltern. Vor Veröffentlichung korrekt ausfüllen und prüfen.
 
-## Hinweis zum Inhalt
-
-Es wurden keine Namen, Qualifikationen oder biografischen Angaben erfunden. Ergänze Host-Profile erst, wenn die Informationen vom Podcast-Team bestätigt wurden.
-# intensiv-erfahren
