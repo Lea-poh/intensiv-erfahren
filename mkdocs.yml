@@ -2,8 +2,6 @@ site_name: Intensiv erfahren
 site_description: Der Podcast über Intensivmedizin – praxisnah, verständlich und wissensorientiert.
 site_url: https://intensiv-erfahren.de
 # repo_url: https://github.com/Lea-poh/intensiv-erfahren
-# repo_name: intensiv-erfahren
-# edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -16,7 +14,6 @@ theme:
     - navigation.sections
     - navigation.top
     - navigation.footer
-    - content.action.edit
     - content.code.copy
   palette:
     - scheme: default
