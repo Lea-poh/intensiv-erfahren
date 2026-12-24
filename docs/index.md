@@ -13,7 +13,7 @@ Wissen, Perspektiven und Erfahrungen aus der Intensivmedizin – verständlich a
 
 [Episoden entdecken](episoden.md){ .md-button }
 
-Für alle, die Intensivmedizin besser verstehen und erleben möchten gibt es auch den den WhatApp Kanal mit weiteren Artikel und Kurznachrichten.
+Für alle, die Intensivmedizin besser verstehen und erleben möchten gibt es auch den den WhatsApp Kanal mit weiteren Artikel und Kurznachrichten.
 
 [WhatsApp Kanal :material-whatsapp:](https://whatsapp.com/channel/0029Vb6B73U77qVKNuMPq62p){ .md-button .md-button--primary target="_blank" rel="noopener" }
 
