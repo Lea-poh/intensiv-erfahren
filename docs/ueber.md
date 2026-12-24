@@ -8,7 +8,7 @@ Im Mittelpunkt stehen Themen aus der Intensivmedizin – praxisnah, kritisch und
 
 <div class="value-list">
   <div><span>01</span><strong>Praxisnah</strong><small>Fragestellungen aus dem klinischen Alltag</small></div>
-  <div><span>02</span><strong>Wissensorientiert</strong><small>Medizinische Themen verständlich eingeordnet</small></div>
+  <div><span>02</span><strong>Wissensorientiert</strong><small>Medizinische Themen nach internationaler Studienlage aufgearbeitet</small></div>
   <div><span>03</span><strong>Im Austausch</strong><small>Perspektiven teilen und voneinander lernen</small></div>
 </div>
 

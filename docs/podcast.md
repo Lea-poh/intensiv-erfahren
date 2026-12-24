@@ -17,6 +17,10 @@ Kleine Artikel und Kurznachrichten gibt es auch über den gleichnamigen Whatsapp
 
 [Kanal auf WhatsApp öffnen :material-whatsapp:](https://whatsapp.com/channel/0029Vb6B73U77qVKNuMPq62p){ .md-button .md-button--primary target="_blank" rel="noopener" }
 
+Oder der Intensivmedizin zum Mitsingen und im Kopf bleiben:
+
+[Intensiv-Musik auf Spotify öffnen :material-spotify:](https://open.spotify.com/intl-de/artist/5iQKerSuNBx2q2h9CE8K3p?si=CTTQ1aHtTc){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
 ## Themen und Perspektiven
 
 Themengebiete umfassen v.a.
