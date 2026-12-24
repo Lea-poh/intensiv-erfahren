@@ -9,8 +9,8 @@ theme:
   name: material
   custom_dir: overrides
   language: de
-  logo: assets/favicon.png
-  favicon: assets/favicon.png
+  logo: assets/favicon.jpg
+  favicon: assets/favicon.jpg
   features:
     - navigation.tabs
     - navigation.sections
@@ -44,6 +44,9 @@ markdown_extensions:
   - md_in_html
   - pymdownx.superfences
   - pymdownx.highlight
+  - pymdownx.emoji:
+     emoji_index: !!python/name:material.extensions.emoji.twemoji
+     emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - toc:
       permalink: true
   - tables
