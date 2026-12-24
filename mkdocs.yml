@@ -1,0 +1,56 @@
+site_name: Intensiv erfahren
+site_description: Der Podcast über Intensivmedizin – praxisnah, verständlich und wissensorientiert.
+site_url: https://DEIN-GITHUB-NAME.github.io/intensiv-erfahren/
+repo_url: https://github.com/DEIN-GITHUB-NAME/intensiv-erfahren
+repo_name: intensiv-erfahren
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: de
+  logo: assets/favicon.png
+  favicon: assets/favicon.png
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.action.edit
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: teal
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/episodes.js
+
+nav:
+  - Startseite: index.md
+  - Podcast: podcast.md
+  - Episoden: episoden.md
+  - Über uns: ueber.md
+  - Kontakt: kontakt.md
+  - Rechtliches:
+      - Impressum: impressum.md
+      - Datenschutz: datenschutz.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - toc:
+      permalink: true
+  - tables
+  - footnotes
+
+# GitHub Pages: build with `mkdocs gh-deploy` or the included Actions workflow.
