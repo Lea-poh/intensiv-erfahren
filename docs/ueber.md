@@ -12,7 +12,7 @@ Im Mittelpunkt stehen Themen aus der Intensivmedizin – praxisnah, kritisch und
   <div><span>03</span><strong>Im Austausch</strong><small>Perspektiven teilen und voneinander lernen</small></div>
 </div>
 
-## Gastgeberinnen und Gastgeber
+## Gastgeberin
 
-Dieser Podcast wird von Dr. med Mara Pohlmeier herausgegeben. 
+Dieser Podcast wird von Dr. med. Mara Pohlmeier herausgegeben. 
 Frau Dr. Pohlmeier ist Oberärztin Intensivmedizin / Kardiologie im Städtisches Klinikum Karlsruhe gGmbH
